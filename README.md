@@ -32,7 +32,7 @@
 
 ## 03 / Elsewhere
 
-[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/omar-khan-toronto/))
+[LinkedIn](https://www.linkedin.com/in/omar-khan-toronto/))
 
 ---
 
