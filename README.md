@@ -32,7 +32,7 @@
 
 ## 03 / Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/omar-khan-toronto/))
+[LinkedIn](https://www.linkedin.com/in/omar-khan-toronto/)
 
 ---
 
