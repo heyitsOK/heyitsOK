@@ -1,15 +1,38 @@
-<h2>Hey 👋, I'm Omar Khan</h2>
-<div>
-  I'm a Computer Science student at Carleton University and a Lead Developer for the Internal Tech Team at Carleton Blueprint. Currently working on the CNN/CTV team at Warner Bros. Discovery as a Software Developer Intern. I have experience in Software and Web Development and I am always looking for new opportunities and challenges to tackle. I recently updated the Carleton Blueprint website with a new front and backend using a more modern tech stack and now I've moved on to work on a cool new project for the Internal Tech Team.
-</div>
 
-<br>
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/2c73e3e5-41fa-4c4f-9ae5-47af0459b4a8" />
 
-<div>
-  Find me on: 
-  <br>
+<br />
 
-  [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-khan-ottawa)
-  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/omark_photography/)
+## 01 / Experience
 
-</div>
+| Organization | What I worked on | When |
+| :--- | :--- | :--- |
+| **Ridges.AI** | [Ridges.AI](https://ridges.ai), [Ridgeline](https://app.ridges.ai) | Oct 2025 - Present |
+| **Warner Bros. Discovery** | CNN All Access Launch for tvOS and Roku | May 2025 - December 2025 |
+| **Ciena** | WaveRouter and 6500 Teams | Sep 2023 - April 2025 |
+| **Blueprint** | [Carleton Blueprint Website and CMS](https://carletonblueprint.org) | May 2024 - Oct 2025 |
+
+<br />
+
+## 02 / Toolbox
+
+**Frontend**
+
+[![Frontend](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,figma&theme=dark)](https://skillicons.dev)
+
+**Backend & Systems**
+
+[![Backend](https://skillicons.dev/icons?i=python,c,cpp,fastapi,flask,nodejs&theme=dark)](https://skillicons.dev)
+
+**Infrastructure & Tools**
+
+[![Tools](https://skillicons.dev/icons?i=docker,linux,git,postgres,mongodb,aws&theme=dark)](https://skillicons.dev)
+
+<br />
+
+## 03 / Elsewhere
+
+[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/omar-khan-toronto/))
+
+---
+
