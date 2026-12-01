@@ -7,7 +7,7 @@
 
 | Organization | What I worked on | When |
 | :--- | :--- | :--- |
-| **Ridges.AI** | [Ridges.AI](https://ridges.ai), [Ridgeline](https://app.ridges.ai) | Oct 2025 - Present |
+| **Ridges.AI** | [Ridges.AI](https://ridges.ai), [Ridgeline](https://app.ridges.ai) (GitHub: [@omar-ridges](https://github.com/omar-ridges)) | Oct 2025 - Present |
 | **Warner Bros. Discovery** | CNN All Access Launch for tvOS and Roku | May 2025 - December 2025 |
 | **Ciena** | WaveRouter and 6500 Teams | Sep 2023 - April 2025 |
 | **Blueprint** | [Carleton Blueprint Website and CMS](https://carletonblueprint.org) | May 2024 - Oct 2025 |
